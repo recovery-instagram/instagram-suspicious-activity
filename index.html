@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password • Instagram</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="https://static.cdninstagram.com/rsrc.php/v3/yI/r/VsK008WgwU5.png">
+    
+</head>
+<body>
+    <main class="container">
+        <div class="main-card">
+            <div class="card-content">
+                <div class="lock-icon-container">
+                    <svg aria-label="Suspicious Activity" class="lock-icon" color="#262626" fill="#262626" height="96" role="img" viewBox="0 0 96 96" width="96">
+                        <circle cx="48" cy="48" fill="transparent" r="47" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></circle>
+                        <path d="M64.004 43.102h-2.128V32.99A13.876 13.876 0 0048.006 19.11a13.876 13.876 0 00-13.87 13.88v10.112h-2.13A2.88 2.88 0 0029.12 46v27.994A2.88 2.88 0 0032.006 76.88h31.996a2.88 2.88 0 002.882-2.886V46a2.88 2.88 0 00-2.88-2.898zm-26.65-10.112a10.652 10.652 0 0121.304 0v10.112H37.354V32.99z" fill="transparent" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                    </svg>
+                </div>
+                
+                <h2 class="title">Suspicious Activity Detected</h2>
+                <p class="subtitle">We detected unusual activity on your account. To secure your account, please enter your current password and create a new one.</p>
+                
+                <form class="reset-form" action="#">
+                    <div class="input-container">
+                        <input type="password" id="current_password" placeholder=" " required>
+                        <label for="current_password">Current Password</label>
+                    </div>
+                    <div class="input-container">
+                        <input type="password" id="new_password" placeholder=" " required>
+                        <label for="new_password">New Password</label>
+                    </div>
+                    <div class="input-container">
+                        <input type="password" id="confirm_password" placeholder=" " required>
+                        <label for="confirm_password">Confirm New Password</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Change Password</button>
+                </form>
+            </div>
+            
+            <div class="card-footer">
+                <a href="#" class="back-to-login">Log out</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#">Meta</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Jobs</a>
+            <a href="#">Help</a>
+            <a href="#">API</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Locations</a>
+            <a href="#">Instagram Lite</a>
+            <a href="#">Threads</a>
+            <a href="#">Contact Uploading & Non-Users</a>
+            <a href="#">Meta Verified</a>
+        </div>
+        <div class="footer-copyright">
+            <select aria-label="Switch Display Language" class="language-select">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+            </select>
+            <span>© 2024 Instagram from Meta</span>
+        </div>
+    </footer>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
